@@ -36,3 +36,14 @@ fan:
     output: fan1_output
     name: "Fan 1"
 ```
+
+## Sounds
+
+Short 16 kHz mono 16-bit FLAC chimes for on-device playback with the `speaker` media player.
+These are third-party sounds and are not covered by this repository's MIT license.
+
+| File | Title | Artist |
+| --- | --- | --- |
+| `sounds/double-chime.flac` | Airplane chime - warning beeps | Jochi SFX |
+| `sounds/single-chime.flac` | Airplane chime - warning beeps | Jochi SFX |
+| `sounds/startup.flac` | UI alert - friendly marimba | Roy's Noise! |
